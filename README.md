@@ -24,10 +24,4 @@ Tiene formato **XML**.
 - **Al desinstalar la app:** Los datos de SharedPreferences se **eliminan completamente**, ya que se almacenan en el espacio privado de la aplicación.
 - **Al limpiar el almacenamiento desde Ajustes:** Los datos también se **borran**, ya que se elimina el directorio privado de la aplicación.
 
----
 
-## 🛠️ Tecnologías
-
-- Kotlin
-- Jetpack Compose
-- SharedPreferences
